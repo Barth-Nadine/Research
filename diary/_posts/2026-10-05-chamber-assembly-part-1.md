@@ -10,10 +10,12 @@ tags:
   - lab-life
 ---
 
-Today, we reassembled the thrust stand after temporarily disassembling it for cleaning. An interesting observation in the first video is that, during the assembly, the knife edges begin to transmit the vibrations.
+Today we put the thrust stand back together. We had taken it apart for cleaning. The first video shows how sensitive the thrust stand is: as soon as it's assembled, even small vibrations are carried through the knife edges.
 
 {% include diary-video.html file="2026-10-05-thruststandassembly" %}
 
-Afterwards, we opened the chamber and began setting up for the Hall thruster experiments. Sueyoshi, a Japanese master’s student, and I installed the frame, followed by the ion collector plate after a quick cleaning. We then installed the thrust stand and positioned the cathode inside the chamber. After that, we measured some distances to address a reviewer’s question. Finally, we installed the thrust calibration motor. This was about everything we could do before installing the thruster itself, which is the next step!
+After that we opened the chamber and started setting up for the Hall thruster experiments. Sueyoshi, a Japanese master's student, and I first installed the frame, then quickly cleaned the ion collector plate and put it in. Next came the thrust stand, and we positioned the cathode inside the chamber. We also measured a few distances, because a reviewer had asked about them. Last, we installed the thrust calibration motor.
+
+That's about everything we can do before the thruster itself goes in. That's the next step!
 
 {% include diary-video.html file="2026-10-05-chamberassembly1" %}

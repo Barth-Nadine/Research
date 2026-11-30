@@ -8,12 +8,12 @@ tags:
   - lab-life
 ---
 
-After the two-week experimental period at the Tsue-Nakasuka Lab, I was finally able to put the cathode back into the vacuum chamber today.
+The two-week experimental period of the Tsue-Nakasuka Lab is over, so today I could finally put my cathode back into the vacuum chamber.
 
-The cathode had been stored outside the chamber for two weeks because the chamber was being used for PMMA combustion experiments. During this time, I kept the cathode in an argon-filled Ziploc bag to protect it from oxidation.
+The cathode had to stay outside the chamber for those two weeks, because the chamber was being used for PMMA combustion experiments. To protect it from oxidation, I kept it in a Ziploc bag filled with argon.
 
-The video below shows a timelapse of the reassembly. The connections were made under a continuous 20 SCCM argon flow to minimize exposure to air. After reassembly, I checked the Swagelok fittings for leaks using Snoop leak detector. Once everything was confirmed to be leak-tight, I closed the chamber and pumped it down to below 1 Torr for storage.
+The video is a timelapse of the reassembly. I made the connections while argon was flowing at 20 SCCM, so the cathode was exposed to as little air as possible. Afterwards I checked the Swagelok fittings for leaks with Snoop. Once everything was leak-tight, I closed the chamber and pumped it down to below 1 Torr, where it can now wait safely.
 
-This means the cathode is now safely back in the chamber and ready for the next experiment!
+The cathode is back where it belongs and ready for the next experiment!
 
 {% include diary-video.html file="2026-08-31-reassembling-cathode" %}

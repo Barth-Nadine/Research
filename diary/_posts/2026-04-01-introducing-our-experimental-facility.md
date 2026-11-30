@@ -10,12 +10,12 @@ tags:
   - facility-tour
 ---
 
-For this first entry, I want to introduce the basic experimental equipment we use here in the lab, through two short videos.
+Welcome to my experimental diary! Before I write about experiments, I want to show you where they actually happen. So here's a little tour of our lab in two videos.
 
-The first video shows our pump room. In it you can see the two rotary pumps (RP) and the mechanical booster pump (MBP) that we use for roughing and backing the vacuum system, as well as the cooling tower we use to keep the pumps cool during operation.
+First, the pump room. Here we have two rotary pumps (RP) and a mechanical booster pump (MBP), which do the first stage of pumping down our vacuum system. You can also see the cooling tower, which keeps the pumps cool while they run.
 
 {% include diary-video.html file="Experimental_Pumproom" %}
 
-The second video introduces the vacuum chamber room itself, where you can see the diffusion pump (DP) connection to the chamber, the area where we actually operate the thruster, and our general experimental setup.
+The second video takes you into the room with the vacuum chamber. You can see where the diffusion pump (DP) connects to the chamber, the spot where we run the thruster, and what our setup looks like overall.
 
 {% include diary-video.html file="Experimental_Room" %}
