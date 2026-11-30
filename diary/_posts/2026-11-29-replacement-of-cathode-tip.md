@@ -15,3 +15,5 @@ So this time I used a new cathode tip, the HCHT500ST, which has a slightly large
 {% include diary-video.html file="2026-11-29_cathodesetup" %}
 
 Over the next few days, we will repeat the process and try to find a solution to the heater problem.
+
+Happy first Advent to everyone reading this!
