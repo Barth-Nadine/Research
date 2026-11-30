@@ -9,15 +9,19 @@ tags:
   - raijin30
 ---
 
-This video shows the operation of my newly designed high-density Hall thruster, RAIJIN30, which has a 2.7 times higher propellant mass flow density than our previous thruster, RAIJIN66. It covers the startup and roughly the first minute of operation, with argon as the propellant.
+This is my thruster, RAIJIN30, running! I designed it to reach a 2.7 times higher propellant mass flow density than our previous thruster, RAIJIN66.
+
+The video is actually from my experiments in July. I haven't been able to run new experiments for a while, so I wanted to share this one to show the thruster in action. It covers the startup and about the first minute of operation, with argon as the propellant.
 
 {% include diary-video.html file="2026-11-24_operation" %}
 
-The cathode was already running before the start. We start the thruster by applying the discharge power. After ignition, we increase the magnetic field. In the video you can see the color of the plume change while this happens, until it settles into a stable plume. The camera shows this stable plume as blue, while to the human eye it looks more purple.
+Before we start, the cathode is already running. Then we switch on the discharge power, and once the thruster ignites, we increase the magnetic field. While we do that, you can see the color of the plume change until it settles into a stable plume. On camera it looks blue, but in the room it looks more purple.
 
-**Why does the plasma have a color?**
-The light comes from the propellant atoms and ions themselves. Electrons in the plasma collide with them and excite them, and when they relax again they emit light at wavelengths that are characteristic of that gas. The color therefore depends on the gas and on how strongly it is ionized.
+**Why does the plasma glow in color?**
+The light comes from the gas itself. Electrons in the plasma hit the argon atoms and ions, and when these relax again they give off light at colors that are typical for each gas. So the color tells you which gas you're using and how strongly it is ionized.
 
-- Argon: neutral argon emits mostly in the red and near-infrared, while singly ionized argon has strong lines in the blue. As more of the gas becomes ionized, the glow shifts from reddish-pink towards blue-violet. This is what we see when the magnetic field is increased: the electrons are confined better, which leads to more ionization, and the plume gets bluer.
-- Xenon, the usual Hall thruster propellant, glows pale blue to lavender. Neon glows red-orange, and nitrogen pink to violet.
-- Camera versus eye: the eye is much less sensitive to deep blue and violet light than a camera sensor, and the camera's color processing shifts the colors further. That is why the same plume looks blue on the video and purple in the room.
+Neutral argon glows mostly red and in the near-infrared, while argon ions glow strongly in the blue. So the more of the gas gets ionized, the bluer the plume gets. That's what happens when we turn up the magnetic field: the electrons are trapped better, more argon gets ionized, and the plume turns blue.
+
+Other gases have their own colors too. Xenon, the gas most Hall thrusters use, glows pale blue to lavender, neon glows red-orange, and nitrogen pink to violet.
+
+And why does it look blue on camera but purple in the room? Our eyes are much less sensitive to deep blue and violet light than a camera sensor, and the camera also processes the colors on its own. So the same plume ends up looking a bit different.
