@@ -11,7 +11,7 @@ tags:
 
 Until now we ran our experiments with the Graphtec logger software and LabVIEW programs. Then the University of Tokyo stopped supporting LabVIEW licenses, so with the help of Claude I built my own Python program that does everything the other programs did, all in one place.
 
-## HallThrusterExperiment: my program for the whole experiment day
+## Hall Thruster Experiment: What my program does
 
 An experiment day is pretty busy. There's a long safety and setup checklist to get through, several data loggers to watch, the thrust stand to handle, and everything needs to be written down. We used to switch between different programs and copy or handwrite our Excel sheets. Now my program takes care of all of it in one place, from opening the chamber until the pumps are shut down.
 
