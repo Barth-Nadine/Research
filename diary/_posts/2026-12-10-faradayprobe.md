@@ -1,6 +1,6 @@
 ---
 title: "How does a Faraday probe work?"
-date: 2026-12-09
+date: 2026-12-10
 excerpt: "A short video explaining how a Faraday probe measures the ion beam, and why we use it to check how much of the beam the ion collector plate misses."
 header:
   video: 2026-12-10_Faradayprobeexplanation.mp4
